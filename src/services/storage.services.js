@@ -1,7 +1,8 @@
+require('dotenv').config()
 const ImageKit = require("@imagekit/nodejs/index.js")
 
 const client = new ImageKit({
-    privateKey : process.env.IMAGEKIT_URL
+    privateKey : process.env.IMAGE_KIT_KEY
 })
 
 
